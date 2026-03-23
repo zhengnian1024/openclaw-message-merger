@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-message-merger",
+  "version": "1.0.0",
+  "description": "Intelligent Message Merging for OpenClaw",
+  "main": "dist/message-merger.js",
+  "types": "dist/message-merger.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "node dist/test.js",
+    "start": "node dist/server.js",
+    "dev": "tsc && node dist/test.js"
+  },
+  "keywords": [
+    "openclaw",
+    "message-merge",
+    "ai",
+    "chatbot"
+  ],
+  "author": "OpenClaw Community",
+  "license": "MIT",
+  "dependencies": {
+    "events": "^3.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
